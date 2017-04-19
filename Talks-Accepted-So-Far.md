@@ -1,0 +1,1 @@
+Please use this page as an unofficial description of presentations at The Perl Conference (North America) 2017.  Once the conference organizers post the official schedule, this page will be superseded.
