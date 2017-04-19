@@ -18,3 +18,5 @@ Breaks CPAN." We'll see some  of the challenges which the Perl 5 Porters
 face in moving the core language  forward without causing major problems
 for CPAN libraries and other users.  And we'll introduce some ideas for
 improvements in the ways we maintain the  health of the ecosystem.
+
+**Length:** 20 minutes
