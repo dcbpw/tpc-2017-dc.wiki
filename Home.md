@@ -12,9 +12,3 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 ## Post-Conference Activities
 
 * 
-
-## Presentations
-
-Until the official schedule of talks is posted by the conference organizers, let's have people have had talks *accepted* post their synopses on a wiki page.
-
-* [[Talks Accepted So Far|talks-accepted-so-far]]
