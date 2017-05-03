@@ -7,6 +7,10 @@
 
 ## Departures
 
+### Thursday, 6/22
+
+* Matt Persico - 9:37am, DCA
+
 ### Friday, 6/23
 
 * Dave Rolsky - 11:39am, DCA
