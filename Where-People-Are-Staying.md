@@ -2,4 +2,6 @@ Should you wish to let people know where you will be staying during The Perl Con
 
 ## Hilton Inn Alexandria at Carlyle
 
+* Matt Persico
 * Dave Rolsky
+
