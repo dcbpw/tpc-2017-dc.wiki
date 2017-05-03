@@ -1,4 +1,4 @@
-This will be a Sunday night dinner for a small group at a vegan-friendly restaurant, organized by Dave Rolsky.
+This will be a Sunday night dinner for a small group (max size 20) at a vegan-friendly restaurant, organized by Dave Rolsky.
 
 The exact time is TBD, but will probably 6:30 or 7:00. The place is also TBD, but please provide suggestions below:
 
