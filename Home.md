@@ -12,3 +12,9 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 ## Post-Conference Activities
 
 * 
+
+## Accommodations
+
+* [[Hotels and Motels Near Alexandria Virginia|hotels-and-motels-near-alexandria-virginia]]
+
+* [[Where People Are Staying|where-people-are-staying]]
