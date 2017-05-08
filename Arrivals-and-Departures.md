@@ -3,7 +3,7 @@
 ### Saturday, 6/17
 
 * Matt Persico - 6:30pm, DCA. 8pm dinner perhaps?
-* Dave Rolsky - 4:15pm-ish, Union Station
+* Dave Rolsky - 4:35pm-ish, Union Station
 
 ### Sunday, 6/18
 
