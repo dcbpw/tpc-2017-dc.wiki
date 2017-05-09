@@ -1,3 +1,14 @@
+## Venue
+
+[US Patent and Trademark Office](https://www.uspto.gov/about-us/uspto-locations/alexandria-virginia-headquarters)
+
+USPTO Madison Building
+
+600 Dulany Street
+
+Alexandria , VA 22314
+
+
 ## Parking
 
 Parking near the U.S. Patent and Trademark Office (USPTO) is an definite option for those willing to make the drive and pay parking fees.
