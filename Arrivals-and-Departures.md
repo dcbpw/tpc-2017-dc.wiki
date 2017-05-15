@@ -8,6 +8,7 @@
 ### Sunday, 6/18
 
 * Jim Keenan - 2:00pm-ish
+* Randal Schwartz - 3:15pm DCA
 
 ## Departures
 
@@ -19,3 +20,7 @@
 ### Friday, 6/23
 
 * Dave Rolsky - 11:39am, DCA
+
+### Saturday, 6/24
+
+* Randal Schwartz - 6:05am, DCA
