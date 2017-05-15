@@ -9,3 +9,6 @@ Should you wish to let people know where you will be staying during The Perl Con
 * Matt Persico
 * Dave Rolsky
 
+## Residence Inn Alexandria Old Town South at Carlyle
+
+* Randal Schwartz
