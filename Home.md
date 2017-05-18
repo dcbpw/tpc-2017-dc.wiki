@@ -2,7 +2,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 ## Pre-Conference Activities
 
-* [[Arrival Dinner|arrival-dinner]]
+* [[Arrivals Dinner|arrivals-dinner]]
 * [[Alt Arrival Dinner|alt-arrival-dinner]]
 
 ## BOFs
