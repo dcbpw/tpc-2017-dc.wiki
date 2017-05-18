@@ -1,5 +1,7 @@
 ## Arrivals Dinner
 
+### Sunday, June 18 2017, 6:00 pm EDT
+
 A TPC (f.k.a. YAPC) tradition.  The night before the first full day of the conference, the conference attendees -- _not_ the conference organizers -- organize a dinner whose focus is
 
 * to get you a good meal and drinks after a day of travel; and 
