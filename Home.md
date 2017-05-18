@@ -1,5 +1,8 @@
 This wiki is for planning things like social activities, BOFs, ad-hoc hackathons, and anything else that isn't an official part of the conference.
 
+* [TPC 2017 Home Page](http://www.perlconference.us/tpc-2017-dc/)
+* [TPC 2017 Schedule](http://www.perlconference.us/tpc-2017-dc/schedule/)
+
 ## Pre-Conference Activities
 
 * [[Arrivals Dinner|arrivals-dinner]]
