@@ -9,6 +9,7 @@
 
 * Jim Keenan - 2:00pm-ish
 * Randal Schwartz - 3:15pm DCA
+* Josh Lavin - 4:00pm DCA
 
 ## Departures
 
@@ -19,6 +20,7 @@
 
 ### Friday, 6/23
 
+* Josh Lavin - 6:05am, DCA
 * Dave Rolsky - 11:39am, DCA
 
 ### Saturday, 6/24
