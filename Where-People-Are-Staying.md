@@ -12,6 +12,7 @@ Should you wish to let people know where you will be staying during The Perl Con
 ## Residence Inn Alexandria Old Town South at Carlyle
 
 * Randal Schwartz
+* Tom Browder
 
 ## Hilton Garden Inn Alexandria Old Town
 
