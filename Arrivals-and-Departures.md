@@ -4,6 +4,7 @@
 
 * Matt Persico - 6:30pm, DCA. 8pm dinner perhaps?
 * Dave Rolsky - 4:35pm-ish, Union Station
+* Lee Johnson - 2:45pm, IAD
 
 ### Sunday, 6/18
 
@@ -17,6 +18,7 @@
 
 * Matt Persico - 9:37am, DCA
 * Jim Keenan - morning
+* Lee Johnson - 5:30pm, IAD
 
 ### Friday, 6/23
 
