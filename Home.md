@@ -2,6 +2,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 * [TPC 2017 Home Page](http://www.perlconference.us/tpc-2017-dc/)
 * [TPC 2017 Schedule](http://www.perlconference.us/tpc-2017-dc/schedule/)
+* [[Lightning Talks Details|Lightning-Talks]]
 
 ## Pre-Conference Activities
 
