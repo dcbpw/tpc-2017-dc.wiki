@@ -4,10 +4,7 @@ We will have about 10 Lightning Talks of 5 minutes each day.  Submit your talk t
 
 In addition to the five minute Lightning Talks where you get to use your computer, slides, and any other tool, we will also have some Lightning Advertisements.  These are only 30 seconds, you don't have to submit a proposal, you don't get any slides, and the only AV assistance offered is a microphone.  If you have a BOF to announce, an auction item to advertise or any other short message you can use the transition time that would be otherwise wasted between Lightning Talks to share your message.  Just show up before we start and take a seat in the assigned seats in the front of the room.
 
-
-
-
-Why Would You Want to do a Lightning Talk?
+## Why Would You Want to do a Lightning Talk?
 
 Maybe you've never given a talk before, and you'd like to start small. For a Lightning Talk, you don't need to make slides, and if you do decide to make slides, you only need to make three.
 
@@ -21,22 +18,22 @@ On the other side, people might want to come to a lightning talk when they would
 
 Still having trouble picking a topic, here are some suggestions:
 
-   1. Why my favorite module is X.
-   2. I want to do cool project X. Does anyone want to help?
-   3. Successful Project: I did project X. It was a success. Here's how you could benefit.
-   4. Failed Project: I did project X. It was a failure, and here's why.
-   5. Heresy: People always say X, but they're wrong. Here's why.
-   6. You All Suck: Here's what is wrong with the our community.
-   7. Call to Action: Let's all do more of X / less of X.
-   8. Wouldn't it be cool if X?
-   9. Someone needs to do X.
-  10. Wish List
-  11. Why X was a mistake.
-  12. Why X looks like a mistake, but isn't.
-  13. What it's like to do X.
-  14. Here's a useful technique that worked.
-  15. Here's a technique I thought would be useful but didn't work.
-  16. Why algorithm X sucks.
-  17. Comparison of algorithms X and Y. 
+1. Why my favorite module is X.
+2. I want to do cool project X. Does anyone want to help?
+3. Successful Project: I did project X. It was a success. Here's how you could benefit.
+4. Failed Project: I did project X. It was a failure, and here's why.
+5. Heresy: People always say X, but they're wrong. Here's why.
+6. You All Suck: Here's what is wrong with the our community.
+7. Call to Action: Let's all do more of X / less of X.
+8. Wouldn't it be cool if X?
+9. Someone needs to do X.
+10. Wish List
+11. Why X was a mistake.
+12. Why X looks like a mistake, but isn't.
+13. What it's like to do X.
+14. Here's a useful technique that worked.
+15. Here's a technique I thought would be useful but didn't work.
+16. Why algorithm X sucks.
+17. Comparison of algorithms X and Y. 
 
 Of course, you could give the talk on anything you wanted, whether or not it is on this list. If we get a full schedule of nothing but five minutes of ranting and raving on each topic, a good time will still be had by most.
