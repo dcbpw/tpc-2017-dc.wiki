@@ -1,30 +1,30 @@
 ## Arrivals
 
-### Saturday, 6/17
+### Saturday, June 17
 
-* Matt Persico - 6:30pm, DCA. 8pm dinner perhaps?
-* Dave Rolsky - 4:35pm-ish, Union Station
-* Lee Johnson - 2:45pm, IAD
+* Matt Persico 18:30 :airplane: DCA - 8pm dinner perhaps?
+* Dave Rolsky 16:35-ish :train: Union Station
+* Lee Johnson 14:45 :airplane: IAD
 
-### Sunday, 6/18
+### Sunday, June 18
 
-* Jim Keenan - 2:00pm-ish
-* Randal Schwartz - 3:15pm DCA
-* Josh Lavin - 4:00pm DCA
+* Jim Keenan 14:00-ish
+* Randal Schwartz 15:15 :airplane: DCA
+* Josh Lavin 16:00 :airplane: DCA
 
 ## Departures
 
-### Thursday, 6/22
+### Thursday, June 22
 
-* Matt Persico - 9:37am, DCA
-* Jim Keenan - morning
-* Lee Johnson - 5:30pm, IAD
+* Matt Persico 09:37 :airplane: DCA
+* Jim Keenan morning
+* Lee Johnson 17:30 :airplane: IAD
 
-### Friday, 6/23
+### Friday, June 23
 
-* Josh Lavin - 6:05am, DCA
-* Dave Rolsky - 11:39am, DCA
+* Josh Lavin 06:05 :airplane: DCA
+* Dave Rolsky 11:39 :airplane: DCA
 
-### Saturday, 6/24
+### Saturday, June 24
 
-* Randal Schwartz - 6:05am, DCA
+* Randal Schwartz 06:05 :airplane: DCA
