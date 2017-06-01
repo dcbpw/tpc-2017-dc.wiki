@@ -2,9 +2,9 @@
 
 ### Saturday, June 17
 
-* 18:30 - Matt Persico  :airplane: DCA - 8pm dinner perhaps?
-* 16:35 - Dave Rolsky :train: Union Station
 * 14:45 - Lee Johnson :airplane: IAD
+* 16:35 - Dave Rolsky :train: Union Station
+* 18:30 - Matt Persico  :airplane: DCA - 8pm dinner perhaps?
 
 ### Sunday, June 18
 
