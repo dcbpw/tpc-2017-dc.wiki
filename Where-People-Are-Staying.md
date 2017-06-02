@@ -6,7 +6,6 @@ Should you wish to let people know where you will be staying during The Perl Con
 
 ## Hilton Inn Alexandria at Carlyle
 
-* Matt Persico
 * Dave Rolsky
 
 ## Residence Inn Alexandria Old Town South at Carlyle
@@ -22,3 +21,4 @@ Should you wish to let people know where you will be staying during The Perl Con
 
 * Sam Batschelet (hexfusion)
 * Josh Lavin (digory)
+* Matt Persico
