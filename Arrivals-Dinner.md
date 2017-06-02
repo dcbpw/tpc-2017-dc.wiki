@@ -66,3 +66,4 @@ $20 per person + 10% tax and gratuity
 * James E Keenan
 * Abigail
 * Lee J
+* David Farrell
