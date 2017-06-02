@@ -11,6 +11,7 @@
 * 14:00 - Jim Keenan
 * 15:15 - Randal Schwartz :airplane: DCA
 * 16:00 - Josh Lavin :airplane: DCA
+* 16:55 - Tom Browder :airplane: IAD
 
 ## Departures
 
@@ -28,3 +29,4 @@
 ### Saturday, June 24
 
 * 06:05 - Randal Schwartz :airplane: DCA
+* 09:00 - Tom Browder via IAD, rental car, to Louisa, VA
