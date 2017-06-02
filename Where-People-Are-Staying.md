@@ -17,3 +17,8 @@ Should you wish to let people know where you will be staying during The Perl Con
 ## Hilton Garden Inn Alexandria Old Town
 
 * Lee Johnson
+
+## Holiday Inn Alexandria at Carlyle
+
+* Sam Batschelet (hexfusion)
+* Josh Lavin (digory)
