@@ -30,4 +30,4 @@
 ### Saturday, June 24
 
 * 06:05 - Randal Schwartz :airplane: DCA
-* 09:00 - Tom Browder via IAD, rental car, to Louisa, VA
+* 09:00 - Tom Browder :airplane: IAD - Rental car to Louisa, VA
