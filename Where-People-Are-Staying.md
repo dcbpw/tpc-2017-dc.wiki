@@ -19,6 +19,8 @@ Should you wish to let people know where you will be staying during The Perl Con
 
 ## Holiday Inn Alexandria at Carlyle
 
+This is the hotel that offered a deal on a block of rooms at a conference rate.  This [special offer](http://tinyurl.com/lutnfbu) ended on June 5.  You might still be able to get the deal if you call the hotel.  If you booked at this hotel without the deal, please let the organizers know so the conference can get credit for your room nights against the required number.
+
 * Sam Batschelet (hexfusion)
 * Josh Lavin (digory)
 * Matt Persico
