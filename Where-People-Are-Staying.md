@@ -24,6 +24,8 @@ This is the hotel that offered a deal on a block of rooms at a conference rate. 
 * Sam Batschelet (hexfusion)
 * Josh Lavin (digory)
 * Matt Persico
+* R Geoffrey Avery
+* Dave Zabka
 
 ## Holiday Inn and Suites Old Town
 
