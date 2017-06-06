@@ -71,3 +71,4 @@ $20 per person + 10% tax and gratuity
 * David H. Adler
 * Matthew Persico
 * Lloyd Fournier
+* Chip Salzenberg
