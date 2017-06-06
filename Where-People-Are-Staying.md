@@ -22,3 +22,4 @@ Should you wish to let people know where you will be staying during The Perl Con
 * Sam Batschelet (hexfusion)
 * Josh Lavin (digory)
 * Matt Persico
+* Chip Salzenberg
