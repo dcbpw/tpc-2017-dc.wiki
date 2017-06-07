@@ -73,3 +73,4 @@ $20 per person + 10% tax and gratuity
 * Lloyd Fournier
 * Chip Salzenberg
 * Charlie Gonzalez
+* Dylan Hardison
