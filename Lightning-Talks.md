@@ -4,6 +4,8 @@ The Lightning Talks may be serious, funny, or both.  They may be given by experi
 
 We will have about 10 Lightning Talks of 5 minutes each day.  Submit your talk through the submit talk link on this website.  The first deadline is with the full length talks.  The second deadline is one week before the conference starts and many proposals will be accepted.  At least two speaking spots on days 2 and 3 will be held open until the day before the talks to give you a chance to see something at the conference and put together a Lightning Talk response.  However if you wait for the later deadlines note that there are fewer spots available and you are less likely to be accepted so please try to submit more than a week before the conference.
 
+### Lightning Advertisements
+
 In addition to the five minute Lightning Talks where you get to use your computer, slides, and any other tool, we will also have some Lightning Advertisements.  These are only 30 seconds, you don't have to submit a proposal, you don't get any slides, and the only AV assistance offered is a microphone.  If you have a BOF to announce, an auction item to advertise or any other short message you can use the transition time that would be otherwise wasted between Lightning Talks to share your message.  Just show up before we start and take a seat in the assigned seats in the front of the room.
 
 ## Why Would You Want to do a Lightning Talk?
