@@ -4,13 +4,13 @@
 
 * 14:45 - Lee Johnson :airplane: IAD
 * 15:35 - Abigail :airplane: IAD
+* 15:15 - Randal Schwartz :airplane: DCA
 * 16:35 - Dave Rolsky :train: Union Station
 * 18:30 - Matt Persico  :airplane: DCA - 8pm dinner perhaps?
 
 ### Sunday, June 18
 
 * 14:00 - Jim Keenan
-* 15:15 - Randal Schwartz :airplane: DCA
 * 16:00 - Josh Lavin :airplane: DCA
 * 16:55 - Tom Browder :airplane: IAD
 
