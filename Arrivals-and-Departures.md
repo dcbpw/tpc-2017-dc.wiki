@@ -3,8 +3,8 @@
 ### Saturday, June 17
 
 * 14:45 - Lee Johnson :airplane: IAD
-* 15:35 - Abigail :airplane: IAD
 * 15:15 - Randal Schwartz :airplane: DCA
+* 15:35 - Abigail :airplane: IAD
 * 16:35 - Dave Rolsky :train: Union Station
 * 18:30 - Matt Persico  :airplane: DCA - 8pm dinner perhaps?
 
