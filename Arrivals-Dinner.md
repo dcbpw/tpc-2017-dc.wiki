@@ -62,7 +62,7 @@ $20 per person + 10% tax and gratuity
 
 ## Attendees
 
-* Randal Schwartz (can be there by 6pm)
+* Randal Schwartz
 * James E Keenan
 * Abigail
 * Lee J
