@@ -6,6 +6,7 @@
 * 15:15 - Randal Schwartz :airplane: DCA
 * 15:35 - Abigail :airplane: IAD
 * 16:35 - Dave Rolsky :train: Union Station
+* 16:50 - Larry & Gloria :airplane: DCA
 * 18:30 - Matt Persico  :airplane: DCA - 8pm dinner perhaps?
 
 ### Sunday, June 18
