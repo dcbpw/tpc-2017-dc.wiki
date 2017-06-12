@@ -18,3 +18,7 @@ Parking near the U.S. Patent and Trademark Office (USPTO) is an definite option 
 * **($7/day)** There is a parking garage next to the AMC 22 Hoffman Center Cinemas.  You can take various back streets or walk down Swamp Fox Road to Eisenhower Avenue to reach the USPTO.  This facility also will allow you to charge an electric out of a handful of standard 110v wall sockets, free of charge.  Look for them in the corners of the garage at levels 2 and up.
 * **($4.85/day)** There are 3,617 parking spaces at the Huntington Metro station for $4.85 a day, though you'll have to get a metro card first. These are $5.00 plus the amount of funding you put on the card at the automated kiosks.  From there you'll spend a little more of that metro card funding to train from Huntington Station one stop north to the Eisenhower Station, and walk a little less than half a mile to the USPTO.
 * **($4.85/day)** There are another 5,069 parking spaces at the Franconia-Springfield Metro station as well, though in that case you'll have to get on the train and take two long stops to the King Street Station, and walk roughly two or three blocks south to the USPTO.
+
+## Weather
+
+[7-day forecast from weather.gov](https://forecast.weather.gov/MapClick.php?lat=38.8048&lon=-77.0469)
