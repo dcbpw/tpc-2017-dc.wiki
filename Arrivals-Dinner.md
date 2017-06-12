@@ -77,3 +77,4 @@ $20 per person + 10% tax and gratuity
 * Larry Wall
 * Gloria Wall
 * Lewis Wall
+* Desmond Daignault
