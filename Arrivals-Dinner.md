@@ -74,3 +74,5 @@ $20 per person + 10% tax and gratuity
 * Chip Salzenberg
 * Charlie Gonzalez
 * Dylan Hardison
+* Larry Wall
+* Gloria Wall
