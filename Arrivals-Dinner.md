@@ -76,3 +76,4 @@ $20 per person + 10% tax and gratuity
 * Dylan Hardison
 * Larry Wall
 * Gloria Wall
+* Lewis Wall
