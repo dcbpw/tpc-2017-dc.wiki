@@ -79,4 +79,6 @@ $20 per person + 10% tax and gratuity
 * Lewis Wall
 * Desmond Daignault
 * Bruce Gray
-
+* Gabriel Munoz
+* Ryan Bladorn
+* Dave Friedel
