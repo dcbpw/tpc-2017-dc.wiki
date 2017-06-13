@@ -31,5 +31,5 @@ This is the hotel that offered a deal on a block of rooms at a conference rate. 
 
 * Chip Salzenberg
 
-## Comfort Inn Alexandria
+##  Budget Host Inn Traveler’s Motel 
 * John Karr
