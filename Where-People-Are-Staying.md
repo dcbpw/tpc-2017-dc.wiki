@@ -30,3 +30,6 @@ This is the hotel that offered a deal on a block of rooms at a conference rate. 
 ## Holiday Inn and Suites Old Town
 
 * Chip Salzenberg
+
+## Comfort Inn Alexandria
+* John Karr
