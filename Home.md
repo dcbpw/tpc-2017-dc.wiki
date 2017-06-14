@@ -27,7 +27,8 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 ## Arrivals and Departures
 
-* [[Arrivals and Departures|arrivals-and-departures]]
+* [[Arrivals and Departures|arrivals-and-departures;-ride-board]]
+* [[Ride Board|arrivals-and-departures;-ride-board]]
 
 ## Travel
 
