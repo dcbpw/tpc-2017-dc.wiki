@@ -72,6 +72,7 @@ $20 per person + 10% tax and gratuity
 * Matthew Persico
 * Lloyd Fournier
 * Chip Salzenberg
+* Nancy Grace
 * Charlie Gonzalez
 * Dylan Hardison
 * Larry Wall
