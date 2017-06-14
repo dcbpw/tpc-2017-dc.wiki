@@ -84,3 +84,4 @@ $20 per person + 10% tax and gratuity
 * Ryan Bladorn
 * Dave Friedel
 * Jay Hannah
+* Stuart Johnston
