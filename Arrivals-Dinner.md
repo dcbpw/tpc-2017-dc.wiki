@@ -83,3 +83,4 @@ $20 per person + 10% tax and gratuity
 * Gabriel Munoz
 * Ryan Bladorn
 * Dave Friedel
+* Jay Hannah
