@@ -4,7 +4,6 @@ The exact time is TBD, but will probably 6:30 or 7:00. The place is also TBD, bu
 
 * [Pho 33](https://www.yelp.com/biz/pho-33-alexandria-2)
 * [Hawwi Ethiopian](http://www.hawirestaurant.com/)
-* [Caphe Banh Mi](http://caphebanhmi.com/)
 
 ## RSVPs
 
