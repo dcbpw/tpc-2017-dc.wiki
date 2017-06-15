@@ -4,15 +4,15 @@ Our reservation is at 7pm. Let's plan to meet in the lobby at 6:30pm. The restau
 
 ## RSVPs
 
-0. Dave Rolsky (autarch)
-0. Nova Patch
-0. Sawyer X
-0. Mickey Nasriachi
-0. Sam Batschelet (hexfusion)
-0. Josh Lavin (digory)
-0. David Gilder
-0. Walt Mankowski
-0. Brian Gottreu
+1. Dave Rolsky (autarch)
+1. Nova Patch
+1. Sawyer X
+1. Mickey Nasriachi
+1. Sam Batschelet (hexfusion)
+1. Josh Lavin (digory)
+1. David Gilder
+1. Walt Mankowski
+1. Brian Gottreu
 
 ### Other
 Unfortunately I can't make it to the conference, but I could probably join y'all for dinner on any given night. I'd love to meet some fellow perl monks irl! ~~ [170442](http://perlmonks.org/?node_id=170442)
