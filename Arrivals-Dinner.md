@@ -67,7 +67,7 @@ $20 per person + 10% tax and gratuity
 * Abigail
 * Lee J
 * David Farrell
-* Tom Browder (will probably be late, not before 6:30ish)
+* Tom Browder
 * David H. Adler
 * Matthew Persico
 * Lloyd Fournier
