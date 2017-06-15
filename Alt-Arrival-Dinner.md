@@ -1,21 +1,18 @@
-This will be a Sunday night dinner for a small group (max size 20) at a vegan-friendly restaurant, organized by Dave Rolsky.
+This will be a Sunday night dinner for up to 12 people at [Pho 33](https://www.yelp.com/biz/pho-33-alexandria-2), organized by Dave Rolsky.
 
-The exact time is TBD, but will probably 6:30 or 7:00. The place is also TBD, but please provide suggestions below:
-
-* [Pho 33](https://www.yelp.com/biz/pho-33-alexandria-2)
-* [Hawwi Ethiopian](http://www.hawirestaurant.com/)
+Our reservation is at 7pm. Let's plan to meet in the lobby at 6:30pm. The restaurant is a 15 minute walk away.
 
 ## RSVPs
 
-* Dave Rolsky (autarch)
-* Nova Patch
-* Sawyer X
-* Mickey Nasriachi
-* Sam Batschelet (hexfusion)
-* Josh Lavin (digory)
-* David Gilder
-* Walt Mankowski
-* Brian Gottreu
+0 Dave Rolsky (autarch)
+0 Nova Patch
+0 Sawyer X
+0 Mickey Nasriachi
+0 Sam Batschelet (hexfusion)
+0 Josh Lavin (digory)
+0 David Gilder
+0 Walt Mankowski
+0 Brian Gottreu
 
 ### Other
 Unfortunately I can't make it to the conference, but I could probably join y'all for dinner on any given night. I'd love to meet some fellow perl monks irl! ~~ [170442](http://perlmonks.org/?node_id=170442)
