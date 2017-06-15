@@ -5,6 +5,7 @@
 * 14:45 - Lee Johnson :airplane: IAD
 * 15:15 - Randal Schwartz :airplane: DCA
 * 15:35 - Abigail :airplane: IAD
+* 16:30 - Nova Patch :bus: Bethesda
 * 16:35 - Dave Rolsky :train: Union Station
 * 16:50 - Larry & Gloria :airplane: DCA
 * 18:30 - Matt Persico  :airplane: DCA - 8pm dinner perhaps?
@@ -16,6 +17,10 @@
 * 16:55 - Tom Browder :airplane: IAD
 
 ## Departures
+
+### Wednesday, June 21
+
+* 18:30 - Nova Patch :bus: Union Station
 
 ### Thursday, June 22
 
