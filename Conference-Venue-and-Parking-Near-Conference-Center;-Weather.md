@@ -11,7 +11,7 @@ Alexandria , VA 22314
 
 ## Parking
 
-Parking near the U.S. Patent and Trademark Office (USPTO) is an definite option for those willing to make the drive and pay parking fees.
+Parking near the U.S. Patent and Trademark Office (USPTO) is a definite option for those willing to make the drive and pay parking fees.
 
 * **($10/day)** Closest to the USPTO, directly attached to the main building by multi-level walkways on both the east and west side are multi-story parking garages that are open to the public.  While you will be competing with USPTO staff for spaces during the weekdays, there's still plenty of space and they each max out at $10 a day. There are also electric car charging spots (110v) on the ground level of the west garage that are free to plug in to, free of charge.
 * **($0/day)** Parking for those who will be staying at the Holiday Inn, utilizing our conference block package, will get free parking there, and would only be a half-mile and very direct walk to the USPTO along Eisenhower avenue.
