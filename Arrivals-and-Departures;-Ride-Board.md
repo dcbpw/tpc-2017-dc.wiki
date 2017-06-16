@@ -8,6 +8,7 @@
 * 16:30 - Nova Patch :bus: Bethesda
 * 16:35 - Dave Rolsky :train: Union Station
 * 16:50 - Larry & Gloria :airplane: DCA
+* 17:31 - Bruce Gray :airplane: DCA
 * 18:30 - Matt Persico  :airplane: DCA - 8pm dinner perhaps?
 
 ### Sunday, June 18
@@ -32,6 +33,7 @@
 
 * 06:05 - Josh Lavin :airplane: DCA
 * 11:39 - Dave Rolsky :airplane: DCA
+* 12:30 - Bruce Gray :airplane: DCA
 
 ### Saturday, June 24
 
