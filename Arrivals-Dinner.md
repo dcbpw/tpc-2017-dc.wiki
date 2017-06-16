@@ -85,3 +85,4 @@ $20 per person + 10% tax and gratuity
 * Dave Friedel
 * Jay Hannah
 * Stuart Johnston
+* Curt Tilmes
