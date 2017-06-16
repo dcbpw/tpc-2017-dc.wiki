@@ -36,3 +36,6 @@ This is the hotel that offered a deal on a block of rooms at a conference rate. 
 
 ##  Budget Host Inn Traveler’s Motel 
 * John Karr
+
+## Courtyard Alexandria Old Town/Southwest
+* Leon Fayer
