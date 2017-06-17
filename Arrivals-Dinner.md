@@ -95,4 +95,4 @@ $20 per person + 10% tax and gratuity
 * Henry Van Styn
 * Andrew Grangaard, Tommy Stanton (won't arrive until 9-something)
 * Drew Taylor (might arrive late)
-Deidre Foster
+* Deidre Foster
