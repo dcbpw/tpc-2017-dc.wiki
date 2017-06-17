@@ -16,11 +16,13 @@
 * 14:00 - Jim Keenan
 * 16:00 - Josh Lavin :airplane: DCA
 * 16:55 - Tom Browder :airplane: IAD
+* 20:54 - Tommy Stanton :airplane: DCA
 
 ## Departures
 
 ### Wednesday, June 21
 
+* 17:32 - Tommy Stanton :airplane: DCA
 * 18:30 - Nova Patch :bus: Union Station
 
 ### Thursday, June 22
