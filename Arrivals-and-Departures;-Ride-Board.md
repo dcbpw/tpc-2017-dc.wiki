@@ -15,6 +15,7 @@
 
 * 14:00 - Jim Keenan
 * 16:00 - Josh Lavin :airplane: DCA
+* 16:37 - Drew Taylor ✈️ DCA
 * 16:55 - Tom Browder :airplane: IAD
 * 20:54 - Tommy Stanton, Andrew Grangaard :airplane: DCA
 
