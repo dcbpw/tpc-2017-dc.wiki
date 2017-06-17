@@ -6,6 +6,8 @@ Should you wish to let people know where you will be staying during The Perl Con
 
 ## Hilton Inn Alexandria at Carlyle
 
+(Maybe this should be "Holiday" instead of "Hilton"?)
+
 * Dave Rolsky
 
 ## Residence Inn Alexandria Old Town South at Carlyle
