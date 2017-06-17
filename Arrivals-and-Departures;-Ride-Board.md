@@ -16,7 +16,7 @@
 * 14:00 - Jim Keenan
 * 16:00 - Josh Lavin :airplane: DCA
 * 16:55 - Tom Browder :airplane: IAD
-* 20:54 - Tommy Stanton :airplane: DCA
+* 20:54 - Tommy Stanton, Andrew Grangaard :airplane: DCA
 
 ## Departures
 
@@ -36,6 +36,7 @@
 * 06:05 - Josh Lavin :airplane: DCA
 * 11:39 - Dave Rolsky :airplane: DCA
 * 12:30 - Bruce Gray :airplane: DCA
+* 16:04 - Andrew Grangaard :airplane: IAD
 
 ### Saturday, June 24
 
