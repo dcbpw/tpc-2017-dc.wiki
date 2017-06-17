@@ -93,3 +93,4 @@ $20 per person + 10% tax and gratuity
 * Mark Gardner
 * Curtis Poe (Ovid) (depends on how tired I will be from an international flight)
 * Henry Van Styn
+* Andrew Grangaard, Tommy Stanton (won't arrive until 9-something)
