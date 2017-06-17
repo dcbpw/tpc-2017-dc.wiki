@@ -92,3 +92,4 @@ $20 per person + 10% tax and gratuity
 * TJ Greb
 * Mark Gardner
 * Curtis Poe (Ovid) (depends on how tired I will be from an international flight)
+* Henry Van Styn
