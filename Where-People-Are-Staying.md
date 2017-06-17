@@ -19,6 +19,9 @@ Should you wish to let people know where you will be staying during The Perl Con
 
 * Randal Schwartz
 * Tom Browder
+* Stevan Little
+* Sawyer X
+* Mickey Nasriachi
 
 ## Hilton Garden Inn Alexandria Old Town
 
