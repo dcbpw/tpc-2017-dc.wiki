@@ -100,3 +100,4 @@ $20 per person + 10% tax and gratuity
 * Michael Hamlin
 * Tracey Clark
 * Ben Lind
+* Edwin Buck
