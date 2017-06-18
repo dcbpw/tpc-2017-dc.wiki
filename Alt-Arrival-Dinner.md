@@ -13,6 +13,7 @@ Our reservation is at 7pm. Let's plan to meet in the lobby at 6:30pm. The restau
 1. David Gilder
 1. Walt Mankowski
 1. Brian Gottreu
+1. Stevan Little
 
 ### Other
 Unfortunately I can't make it to the conference, but I could probably join y'all for dinner on any given night. I'd love to meet some fellow perl monks irl! ~~ [170442](http://perlmonks.org/?node_id=170442)
