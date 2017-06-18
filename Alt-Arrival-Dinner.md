@@ -6,14 +6,14 @@ Our reservation is at 7pm. Let's plan to meet in the lobby at 6:30pm. The restau
 
 1. Dave Rolsky (autarch)
 1. Nova Patch — I’ll meet at Pho 33
-1. Sawyer X
-1. Mickey Nasriachi
+1. Sawyer X — I’ll meet at Pho 33
+1. Mickey Nasriachi — I’ll meet at Pho 33
 1. Sam Batschelet (hexfusion)
 1. Josh Lavin (digory)
 1. David Gilder
 1. Walt Mankowski
 1. Brian Gottreu
-1. Stevan Little
+1. Stevan Little — I’ll meet at Pho 33
 1. Brad Lhotsky (reyjrar) - I'll meet at Pho 33
 
 ### Other
