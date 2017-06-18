@@ -98,3 +98,4 @@ $20 per person + 10% tax and gratuity
 * Deidre Foster
 * Daniel Dragan
 * Michael Hamlin
+* Tracey Clark
