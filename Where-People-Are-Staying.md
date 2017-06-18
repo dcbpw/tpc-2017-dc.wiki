@@ -39,6 +39,7 @@ This is the hotel that offered a deal on a block of rooms at a conference rate. 
 * Jay Hannah (booked Jun 14, they said the TPC block was closed and did meet contract, so no worries there?)
 * Liam McNerney
 * Bruce Gray
+* Mark Gardner
 
 ## Holiday Inn and Suites Old Town
 
