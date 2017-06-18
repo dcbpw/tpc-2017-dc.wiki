@@ -5,7 +5,7 @@ Our reservation is at 7pm. Let's plan to meet in the lobby at 6:30pm. The restau
 ## RSVPs
 
 1. Dave Rolsky (autarch)
-1. Nova Patch
+1. Nova Patch — I’ll meet at Pho 33
 1. Sawyer X
 1. Mickey Nasriachi
 1. Sam Batschelet (hexfusion)
