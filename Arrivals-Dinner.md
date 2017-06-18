@@ -99,3 +99,4 @@ $20 per person + 10% tax and gratuity
 * Daniel Dragan
 * Michael Hamlin
 * Tracey Clark
+* Ben Lind
