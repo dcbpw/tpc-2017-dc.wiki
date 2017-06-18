@@ -97,3 +97,4 @@ $20 per person + 10% tax and gratuity
 * Drew Taylor (might arrive late)
 * Deidre Foster
 * Daniel Dragan
+* Michael Hamlin
