@@ -2,20 +2,20 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 
 Preliminary Monday Lineup
 
-Things I Released Recently-ish - Dave Rolsky
-Tell Us Your Story - Ruth Holloway
-LibCurl, The BEST web client for Perl 6 - Curt Tilmes
+* Things I Released Recently-ish - Dave Rolsky
+* Tell Us Your Story - Ruth Holloway
+* LibCurl, The BEST web client for Perl 6 - Curt Tilmes
 	
-Why Dart should be your next programming language - Randal L. Schwartz
-A new deprecation policy for perl - Abigail
-How I get to the â˜ž - David Golden
+* Why Dart should be your next programming language - Randal L. Schwartz
+* A new deprecation policy for perl - Abigail
+* How I get to the â˜ž - David Golden
 	
-Re-installing without installing - Graham Ollis
-Emulating Any API (and some other topics) - Lee Johnson
-sudo - Redacted
+* Re-installing without installing - Graham Ollis
+* Emulating Any API (and some other topics) - Lee Johnson
+* sudo - Redacted
 	
-Kite Photography with the Raspberry Pi & Perl - Zachary Zebrowski
-Open Mic==Lightening Talk - Mark Prather
+* Kite Photography with the Raspberry Pi & Perl - Zachary Zebrowski
+* Open Mic==Lightening Talk - Mark Prather
 
 
 The Lightning Talks may be serious, funny, or both.  They may be given by experienced speakers already giving full length talks or by first time speakers just starting out (this is a great way to get started if you have something to say).  If you are a first time speaker you will win a tie with an experience speaker when the schedule is made if it comes to ie celet.  Today's first time speaker could be tomorrow's keynote speaker.
