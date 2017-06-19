@@ -2,7 +2,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 
 # Talks
 
-##Preliminary Monday Lineup
+## Preliminary Monday Lineup
 
 * Things I Released Recently-ish - Dave Rolsky
 * Tell Us Your Story - Ruth Holloway
