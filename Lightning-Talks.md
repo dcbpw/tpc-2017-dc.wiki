@@ -1,6 +1,8 @@
 Submit your talk through the [lighting talk signup google form](https://docs.google.com/forms/d/11s0_sYOekq__EWnmfQix1xAf1azfbcGbjSMVkKNSsjc/)!
 
-Preliminary Monday Lineup
+# Talks
+
+##Preliminary Monday Lineup
 
 * Things I Released Recently-ish - Dave Rolsky
 * Tell Us Your Story - Ruth Holloway
@@ -17,6 +19,19 @@ Preliminary Monday Lineup
 * Kite Photography with the Raspberry Pi & Perl - Zachary Zebrowski
 * Open Mic==Lightening Talk - Mark Prather
 
+## Accepted but not yet in order (assume these on Tuesday for now)
+
+* Manners for Perl Scripts - Len Budney
+* Impact of U.S. Immigration Policies on Open Source Communities - James E Keenan
+
+* Hacking the Interview Process: Interviewees Edition - Brad Lhotsky
+* Hacking the Interview Process: Interviewers Edition - Brad Lhotsky
+* Reinventing Foswiki - Vadim Belman
+* Election Protection Runs On Request Tracker - Brian Duggan
+* Hacking the TT2 Parser for Performance - Dylan Hardison
+
+
+# Description of Lightning Talks in general
 
 The Lightning Talks may be serious, funny, or both.  They may be given by experienced speakers already giving full length talks or by first time speakers just starting out (this is a great way to get started if you have something to say).  If you are a first time speaker you will win a tie with an experience speaker when the schedule is made if it comes to ie celet.  Today's first time speaker could be tomorrow's keynote speaker.
 
