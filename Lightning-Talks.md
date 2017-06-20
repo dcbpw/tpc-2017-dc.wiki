@@ -2,7 +2,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 
 # Talks
 
-## Preliminary Monday Lineup
+## Monday Lineup
 
 * Things I Released Recently-ish - Dave Rolsky
 * Tell Us Your Story - Ruth Holloway
@@ -19,22 +19,22 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * Kite Photography with the Raspberry Pi & Perl - Zachary Zebrowski
 * Open Mic==Lightening Talk - Mark Prather
 
-## Accepted but not yet in order (assume these on Tuesday for now)
+## Tuesday lineup (maybe one too many)
 
-* Manners for Perl Scripts - Len Budney
-* Impact of U.S. Immigration Policies on Open Source Communities - James E Keenan
-* grep::meta::cpan - Nicolas R.
-* Perl 6 Str Considered Harmful (not really, but you have to be careful) - Chas. Owens
-
-
-* Hacking the Interview Process: Interviewees Edition - Brad Lhotsky
-* Hacking the Interview Process: Interviewers Edition - Brad Lhotsky
 * Reinventing Foswiki - Vadim Belman
 * Election Protection Runs On Request Tracker - Brian Duggan
+* Hacking the Interview Process: Interviewees Edition - Brad Lhotsky
+* Hacking the Interview Process: Interviewers Edition - Brad Lhotsky
+
+* grep::meta::cpan - Nicolas R.
+* Manners for Perl Scripts - Len Budney
 * Hacking the TT2 Parser for Performance - Dylan Hardison
-* Adventures in Public Speaking - Leon Fayer
+* Perl 6 Str Considered Harmful (not really, but you have to be careful) - Chas. Owens
+
 * Cache::Reddit - David Farrell
 * Build Your Own Peace of Mind - Joel Berger
+* Adventures in Public Speaking - Leon Fayer
+* Impact of U.S. Immigration Policies on Open Source Communities - James E Keenan
 
 ## Accepted for Wednesdsay, not in order
 
