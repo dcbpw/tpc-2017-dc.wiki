@@ -14,7 +14,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 	
 * Re-installing without installing - Graham Ollis
 * Emulating Any API (and some other topics) - Lee Johnson
-* sudo - Redacted
+* sudo From a Folder:  For the Slightly Trusted User - R Geoffrey Avery
 	
 * Kite Photography with the Raspberry Pi & Perl - Zachary Zebrowski
 * Open Mic==Lightening Talk - Mark Prather
@@ -23,14 +23,19 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 
 * Manners for Perl Scripts - Len Budney
 * Impact of U.S. Immigration Policies on Open Source Communities - James E Keenan
+* grep::meta::cpan - Nicolas R.
+
 
 * Hacking the Interview Process: Interviewees Edition - Brad Lhotsky
 * Hacking the Interview Process: Interviewers Edition - Brad Lhotsky
 * Reinventing Foswiki - Vadim Belman
 * Election Protection Runs On Request Tracker - Brian Duggan
 * Hacking the TT2 Parser for Performance - Dylan Hardison
+* Adventures in Public Speaking - Leon Fayer
 
+## Accepted for Wednesdsay, not in order
 
+* Amazon::Dash::Button - Nicolas R.
 # Description of Lightning Talks in general
 
 The Lightning Talks may be serious, funny, or both.  They may be given by experienced speakers already giving full length talks or by first time speakers just starting out (this is a great way to get started if you have something to say).  If you are a first time speaker you will win a tie with an experience speaker when the schedule is made if it comes to ie celet.  Today's first time speaker could be tomorrow's keynote speaker.
