@@ -12,7 +12,8 @@ Some BOFs from last year were: "Perl 6", "Perl 11", "Knitting", "Scalability", a
 
 * Perl 6
 
-The Perl 6 BOF will be Tuesday night after the "Inventors Hall of Fame" social event; exact time and place are being determined.
+The Perl 6 BOF will be Tuesday night after the "Inventors Hall of Fame" social event; exact time and place are:
+18:45, at the couches next to the colorful rain barrel, near where you picked up your badge and T-shirt.
 
 ## Pre-Conference Activities
 
