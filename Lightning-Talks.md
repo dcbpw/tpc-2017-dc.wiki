@@ -24,6 +24,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * Manners for Perl Scripts - Len Budney
 * Impact of U.S. Immigration Policies on Open Source Communities - James E Keenan
 * grep::meta::cpan - Nicolas R.
+* Perl 6 Str Considered Harmful (not really, but you have to be careful) - Chas. Owens
 
 
 * Hacking the Interview Process: Interviewees Edition - Brad Lhotsky
@@ -32,10 +33,15 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * Election Protection Runs On Request Tracker - Brian Duggan
 * Hacking the TT2 Parser for Performance - Dylan Hardison
 * Adventures in Public Speaking - Leon Fayer
+* Cache::Reddit - David Farrell
+* Build Your Own Peace of Mind - Joel Berger
 
 ## Accepted for Wednesdsay, not in order
 
 * Amazon::Dash::Button - Nicolas R.
+* For the love of Perl - Charlie Gonzalez
+*  - 
+
 # Description of Lightning Talks in general
 
 The Lightning Talks may be serious, funny, or both.  They may be given by experienced speakers already giving full length talks or by first time speakers just starting out (this is a great way to get started if you have something to say).  If you are a first time speaker you will win a tie with an experience speaker when the schedule is made if it comes to ie celet.  Today's first time speaker could be tomorrow's keynote speaker.
