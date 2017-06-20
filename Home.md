@@ -4,14 +4,20 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [TPC 2017 Schedule](http://www.perlconference.us/tpc-2017-dc/schedule/)
 * [[Lightning Talks Details|Lightning-Talks]]
 
+## BOFs
+
+"Birds Of a Feather" sessions are informal gatherings of like-minded individuals who wish to discuss a certain topic without a pre-planned agenda.
+
+Some BOFs from last year were: "Perl 6", "Perl 11", "Knitting", "Scalability", and "Perl and the Early Web".
+
+* Perl 6
+
+The Perl 6 BOF will be Tuesday night after the "Inventors Hall of Fame" social event; exact time and place are being determined.
+
 ## Pre-Conference Activities
 
 * [[Arrivals Dinner|arrivals-dinner]]
 * [[Alt Arrival Dinner|alt-arrival-dinner]]
-
-## BOFs
-
-* 
 
 ## Post-Conference Activities
 
