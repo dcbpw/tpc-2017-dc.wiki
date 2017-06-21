@@ -37,6 +37,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 
 ## Wednesdsay Lineup
 
+* Cache::Reddit - David Farrell
 * A Personalized Calendar with Perl - Tom Browder (tbrowder)
 * MooX::Commander - Eric Johnson
 * Perl::XX::More - Deidré Foster
@@ -48,7 +49,6 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * Patents, IP: Phrasal presentation - Fran Lorin
 * Reverse Engineering Scanner Drivers - M. Allan Noah
 
-* Cache::Reddit - David Farrell
 * CPAN Testers Has An API - Doug Bell
 * A single git bit - Lee Johnson
 * In Response to D. Conway's Test::Expr - Chad "Exodist" Granum
