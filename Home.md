@@ -43,6 +43,7 @@ The "Compiling Perl" BOF was lunch at the cafeteria on Wednesday:
 * Desmond Daignault
 * Chas Owens
 * Bruce Gray
+
 Representing RPerl, FFI projects, PDL, C::Blocks, and VMs.
 
 
