@@ -40,7 +40,10 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * Amazon::Dash::Button - Nicolas R.
 * For the love of Perl - Charlie Gonzalez
 * Cache::Reddit - David Farrell
-*  - 
+* In Response to D. Conway's Test::Expr - Chad "Exodist" Granum
+
+* A Great Huge Love (Community Advocacy) - Mark Prather
+* Something about TPC2018 - coming soon
 
 # Description of Lightning Talks in general
 
