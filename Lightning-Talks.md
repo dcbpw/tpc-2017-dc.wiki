@@ -29,7 +29,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * grep::meta::cpan - Nicolas R.
 * Manners for Perl Scripts - Len Budney
 * Hacking the TT2 Parser for Performance - Dylan Hardison
-* Perl 6 Str Considered Harmful (not really, but you have to be careful) - Chas. Owens
+* [Perl 6 Str Considered Harmful (not really, but you have to be careful)](http://htmlpreview.github.io/?https://raw.githubusercontent.com/cowens/talks/e7b1a5f8eb5bd02431773a12c2df132b2db17e32/lightning/p6str_harmful.html#slide1) - Chas. Owens
 
 * Cache::Reddit - David Farrell
 * Build Your Own Peace of Mind - Joel Berger
