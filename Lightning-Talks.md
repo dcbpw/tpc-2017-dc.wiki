@@ -14,14 +14,14 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 	
 * Re-installing without installing - Graham Ollis
 * Emulating Any API (and some other topics) - Lee Johnson
-* sudo From a Folder:  For the Slightly Trusted User - R Geoffrey Avery
+* [sudo From a Folder:  For the Slightly Trusted User](https://www.slideshare.net/rGeoffrey) - R Geoffrey Avery
 	
 * Kite Photography with the Raspberry Pi & Perl - Zachary Zebrowski
 * Open Mic==Lightening Talk - Mark Prather
 
 ## Tuesday lineup
 
-* Reinventing Foswiki - Vadim Belman
+* [Reinventing Foswiki](https://foswiki.org/Main/VadimBelman) - Vadim Belman
 * Election Protection Runs On Request Tracker - Brian Duggan
 * Hacking the Interview Process: Interviewees Edition - Brad Lhotsky
 * Hacking the Interview Process: Interviewers Edition - Brad Lhotsky
@@ -35,7 +35,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * [Adventures in Public Speaking](https://www.slideshare.net/LeonFayer1/adventures-in-public-speaking) - Leon Fayer
 * [Impact of U.S. Immigration Policies on Open Source Communities](http://thenceforward.net/perl/tpc/TPC-NA-2017/immigration_slides/index.html) - James E Keenan
 
-## Accepted for Wednesdsay, not in order (this is the full lineup)
+## Wednesdsay Lineup
 
 * A Personalized Calendar with Perl - Tom Browder (tbrowder)
 * MooX::Commander - Eric Johnson
