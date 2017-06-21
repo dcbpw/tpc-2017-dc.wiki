@@ -43,7 +43,6 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * Perl::XX::More - Deidré Foster
 * :Perl6 - Brock Wilcox
 
-* A Personalized Calendar with Perl - Tom Browder (tbrowder)
 * For the love of Perl - Charlie Gonzalez
 * A Great Huge Love (Community Advocacy) - Mark Prather
 * Patents, IP: Phrasal presentation - Fran Lorin
@@ -52,6 +51,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * CPAN Testers Has An API - Doug Bell
 * A single git bit - Lee Johnson
 * In Response to D. Conway's Test::Expr - Chad "Exodist" Granum
+* A Personalized Calendar with Perl - Tom Browder (tbrowder)
 
 * topic - MST
 * #speakerlife - John Anderson
