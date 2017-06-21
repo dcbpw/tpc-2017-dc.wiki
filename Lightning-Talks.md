@@ -37,24 +37,24 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 
 ## Accepted for Wednesdsay, not in order (this is the full lineup)
 
-* Amazon::Dash::Button - Nicolas R.
-* For the love of Perl - Charlie Gonzalez
-* Cache::Reddit - David Farrell
-* In Response to D. Conway's Test::Expr - Chad "Exodist" Granum
-
-* A Great Huge Love (Community Advocacy) - Mark Prather
-* Perl::XX::More - Deidré Foster
-* :Perl6 - Brock Wilcox
-* CPAN Testers Has An API - Doug Bell
-
-* Administering Slack Contests with Perl - Drew Taylor
 * A Personalized Calendar with Perl - Tom Browder (tbrowder)
 * MooX::Commander - Eric Johnson
-* #speakerlife - John Anderson
+* Perl::XX::More - Deidré Foster
+* :Perl6 - Brock Wilcox
 
+* For the love of Perl - Charlie Gonzalez
+* A Great Huge Love (Community Advocacy) - Mark Prather
 * Patents, IP: Phrasal presentation - Fran Lorin
 * Reverse Engineering Scanner Drivers - M. Allan Noah
-* placeholder
+
+* Cache::Reddit - David Farrell
+* Administering Slack Contests with Perl - Drew Taylor
+* CPAN Testers Has An API - Doug Bell
+* A single git bit - Lee Johnson
+* In Response to D. Conway's Test::Expr - Chad "Exodist" Granum
+
+* #speakerlife - John Anderson
+* Amazon::Dash::Button - Nicolas R.
 
 # Description of Lightning Talks in general
 
