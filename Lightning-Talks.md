@@ -43,7 +43,9 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * In Response to D. Conway's Test::Expr - Chad "Exodist" Granum
 
 * A Great Huge Love (Community Advocacy) - Mark Prather
-* 
+* Perl::XX::More - Deidré Foster
+* :Perl6 - Brock Wilcox
+* CPAN Testers Has An API - Doug Bell
 
 # Description of Lightning Talks in general
 
