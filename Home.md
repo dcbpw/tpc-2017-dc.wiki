@@ -41,8 +41,8 @@ The Perl 6 BOF will be Tuesday night after the "Inventors Hall of Fame" social e
 * Curt Tilmes (ctilmes)
 * Brock Wilcox (awwaiid)
 * Bruce Gray (Util)
+* Larry Sherwood
 * Larry Wall (TimToady)
-* "The Other Larry" (who last name we did not capture; please fill in if you know!)
 
 
 The "Compiling Perl" BOF was lunch at the cafeteria on Wednesday:
