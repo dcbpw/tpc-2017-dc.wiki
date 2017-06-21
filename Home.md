@@ -4,9 +4,9 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [TPC 2017 Schedule](http://www.perlconference.us/tpc-2017-dc/schedule/)
 * [[Lightning Talks Details|Lightning-Talks]]
 
-## Hackathons
+# Hackathons
 
-# Perl 6 - docs, tutoring, and "real" work
+* Perl 6 - docs, tutoring, and "real" work
 
 A Perl 6 hackathon will be held on Thursday at the conference hotel (Holiday Inn Alexandria at Carlyle), near or in the lobby or bar.
 
