@@ -53,6 +53,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * A single git bit - Lee Johnson
 * In Response to D. Conway's Test::Expr - Chad "Exodist" Granum
 
+* topic - MST
 * #speakerlife - John Anderson
 * Amazon::Dash::Button - Nicolas R.
 
