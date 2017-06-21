@@ -44,7 +44,7 @@ The "Compiling Perl" BOF was lunch at the cafeteria on Wednesday:
 * Chas Owens
 * Bruce Gray
 
-Representing RPerl, FFI projects, PDL, C::Blocks, and VMs.
+Representing RPerl, FFI projects, Native interfaces, PDL, C::Blocks, and VMs.
 
 
 ## Pre-Conference Activities
