@@ -40,6 +40,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * A Personalized Calendar with Perl - Tom Browder (tbrowder)
 * MooX::Commander - Eric Johnson
 * Perl::XX::More - Deidré Foster
+* Administering Slack Contests with Perl - Drew Taylor
 * :Perl6 - Brock Wilcox
 
 * For the love of Perl - Charlie Gonzalez
@@ -48,7 +49,6 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * Reverse Engineering Scanner Drivers - M. Allan Noah
 
 * Cache::Reddit - David Farrell
-* Administering Slack Contests with Perl - Drew Taylor
 * CPAN Testers Has An API - Doug Bell
 * A single git bit - Lee Johnson
 * In Response to D. Conway's Test::Expr - Chad "Exodist" Granum
