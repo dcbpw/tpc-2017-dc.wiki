@@ -39,9 +39,9 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 
 * Cache::Reddit - David Farrell
 * A Personalized Calendar with Perl - Tom Browder (tbrowder)
+* Administering Slack Contests with Perl - Drew Taylor
 * MooX::Commander - Eric Johnson
 * Perl::XX::More - Deidré Foster
-* Administering Slack Contests with Perl - Drew Taylor
 * :Perl6 - Brock Wilcox
 
 * For the love of Perl - Charlie Gonzalez
