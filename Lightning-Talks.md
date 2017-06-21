@@ -31,7 +31,6 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * Hacking the TT2 Parser for Performance - Dylan Hardison
 * [Perl 6 Str Considered Harmful (not really, but you have to be careful)](http://htmlpreview.github.io/?https://raw.githubusercontent.com/cowens/talks/e7b1a5f8eb5bd02431773a12c2df132b2db17e32/lightning/p6str_harmful.html#slide1) - Chas. Owens
 
-* Cache::Reddit - David Farrell
 * Build Your Own Peace of Mind - Joel Berger
 * [Adventures in Public Speaking](https://www.slideshare.net/LeonFayer1/adventures-in-public-speaking) - Leon Fayer
 * [Impact of U.S. Immigration Policies on Open Source Communities](http://thenceforward.net/perl/tpc/TPC-NA-2017/immigration_slides/index.html) - James E Keenan
@@ -40,6 +39,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 
 * Amazon::Dash::Button - Nicolas R.
 * For the love of Perl - Charlie Gonzalez
+* Cache::Reddit - David Farrell
 *  - 
 
 # Description of Lightning Talks in general
