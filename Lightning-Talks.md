@@ -19,7 +19,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * Kite Photography with the Raspberry Pi & Perl - Zachary Zebrowski
 * Open Mic==Lightening Talk - Mark Prather
 
-## Tuesday lineup (maybe one too many)
+## Tuesday lineup
 
 * Reinventing Foswiki - Vadim Belman
 * Election Protection Runs On Request Tracker - Brian Duggan
@@ -35,7 +35,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * [Adventures in Public Speaking](https://www.slideshare.net/LeonFayer1/adventures-in-public-speaking) - Leon Fayer
 * [Impact of U.S. Immigration Policies on Open Source Communities](http://thenceforward.net/perl/tpc/TPC-NA-2017/immigration_slides/index.html) - James E Keenan
 
-## Accepted for Wednesdsay, not in order
+## Accepted for Wednesdsay, not in order (this is the full lineup)
 
 * Amazon::Dash::Button - Nicolas R.
 * For the love of Perl - Charlie Gonzalez
