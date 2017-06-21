@@ -34,7 +34,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * Cache::Reddit - David Farrell
 * Build Your Own Peace of Mind - Joel Berger
 * [Adventures in Public Speaking](https://www.slideshare.net/LeonFayer1/adventures-in-public-speaking) - Leon Fayer
-* Impact of U.S. Immigration Policies on Open Source Communities - James E Keenan
+* [Impact of U.S. Immigration Policies on Open Source Communities](http://thenceforward.net/perl/tpc/TPC-NA-2017/immigration_slides/index.html) - James E Keenan
 
 ## Accepted for Wednesdsay, not in order
 
