@@ -4,6 +4,20 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [TPC 2017 Schedule](http://www.perlconference.us/tpc-2017-dc/schedule/)
 * [[Lightning Talks Details|Lightning-Talks]]
 
+## Hackathons
+
+# Perl 6 - docs, tutoring, and "real" work
+
+A Perl 6 hackathon will be held on Thursday at the conference hotel (Holiday Inn Alexandria at Carlyle), near or in the lobby or bar.
+
+Just the Docs part of last year's hackathon found several problems in the docs (found by beginners!), and at least two new people who have worked on Perl 6 through the year.
+
+Bruce Gray (Util) will be in the lobby by 9:30, to help connect people who have projects needing hands/eyes/brains with people offering such, and to run the Docs part of the work.
+
+(Feel free to show up and start before 9:30).
+
+Many people intend to participate, but are in MJD's class, so we expect a jump in participation when that class ends at 5:30.
+
 ## BOFs
 
 "Birds Of a Feather" sessions are informal gatherings of like-minded individuals who wish to discuss a certain topic without a pre-planned agenda.
