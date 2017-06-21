@@ -31,6 +31,21 @@ The Perl 6 BOF will be Tuesday night after the "Inventors Hall of Fame" social e
 * "The Other Larry" (who last name we did not capture; please fill in if you know!)
 
 
+The "Compiling Perl" BOF was lunch at the cafeteria on Wednesday:
+* Richard Dean Johnson
+* Will "The Chill" Braswell
+* Graham Ollis
+* Joel Berger
+* Chris Marshall
+* David Mertens
+* Dylan Hardison
+* Vadim Belman
+* Desmond Daignault
+* Chas Owens
+* Bruce Gray
+Representing RPerl, FFI projects, PDL, C::Blocks, and VMs.
+
+
 ## Pre-Conference Activities
 
 * [[Arrivals Dinner|arrivals-dinner]]
