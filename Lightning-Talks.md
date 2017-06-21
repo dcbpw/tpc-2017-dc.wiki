@@ -52,6 +52,9 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 * MooX::Commander - Eric Johnson
 * #speakerlife - John Anderson
 
+* Patents, IP: Phrasal presentation - Fran Lorin
+* Reverse Engineering Scanner Drivers - M. Allan Noah
+* placeholder
 
 # Description of Lightning Talks in general
 
