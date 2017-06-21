@@ -4,19 +4,19 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 
 ## Monday Lineup
 
-* Things I Released Recently-ish - Dave Rolsky
+* Things I Released Recently-ish - Dave Rolsky [youtube](https://www.youtube.com/watch?v=DVKfBV2xngg)
 * Tell Us Your Story - Ruth Holloway
 * LibCurl, The BEST web client for Perl 6 - Curt Tilmes
 	
 * Why Dart should be your next programming language - Randal L. Schwartz
 * A new deprecation policy for perl - Abigail
-* How I get to the â˜ž - David Golden
+* How I get to the â˜ž - David Golden [youtube](https://www.youtube.com/watch?v=vQ5qWey_SO4)
 	
 * Re-installing without installing - Graham Ollis
-* Emulating Any API (and some other topics) - Lee Johnson
-* [sudo From a Folder:  For the Slightly Trusted User](https://www.slideshare.net/rGeoffrey) - R Geoffrey Avery
+* Emulating Any API (and some other topics) - Lee Johnson [youtube](https://www.youtube.com/watch?v=cNlMIa-YOnM)
+* [sudo From a Folder:  For the Slightly Trusted User](https://www.slideshare.net/rGeoffrey) - R Geoffrey Avery [youtube](https://www.youtube.com/watch?v=RarVGKBar0A)
 	
-* Kite Photography with the Raspberry Pi & Perl - Zachary Zebrowski
+* Kite Photography with the Raspberry Pi & Perl - Zachary Zebrowski [youtube](https://www.youtube.com/watch?v=pQr8iNv4Ld4)
 * Open Mic==Lightening Talk - Mark Prather
 
 ## Tuesday lineup
