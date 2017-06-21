@@ -38,12 +38,12 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 ## Wednesdsay Lineup
 
 * Cache::Reddit - David Farrell
-* A Personalized Calendar with Perl - Tom Browder (tbrowder)
 * Administering Slack Contests with Perl - Drew Taylor
 * MooX::Commander - Eric Johnson
 * Perl::XX::More - Deidré Foster
 * :Perl6 - Brock Wilcox
 
+* A Personalized Calendar with Perl - Tom Browder (tbrowder)
 * For the love of Perl - Charlie Gonzalez
 * A Great Huge Love (Community Advocacy) - Mark Prather
 * Patents, IP: Phrasal presentation - Fran Lorin
