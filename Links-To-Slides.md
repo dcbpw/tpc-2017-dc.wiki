@@ -73,3 +73,13 @@
 * Writing Useful Scientific Analysis Software - David Mertens
 * Writing XS in Plain C - bulk88
 * Your Perl 5 brain, on Perl 6 - Bruce Gray
+
+# Lightning Talks
+
+## Monday
+
+## Tuesday
+
+## Wednesday
+
+[A Perl Calendar](http://niceville.pm.org/talks/2017/perl-calendar.pdf) - Tom Browder
