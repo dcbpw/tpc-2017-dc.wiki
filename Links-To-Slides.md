@@ -1,5 +1,5 @@
 # Track Presentations
-* [A Brief History of Timekeeping](http://kyzn.org/present/YAPC_2017_20_timekeeping.pdf) - Kivanc Yazan
+* [A Brief History of Timekeeping](http://kyzn.org/slides/TPC/2017/timekeeping.pdf) - Kivanc Yazan
 * A Date with Perl - Dave Rolsky
 * A Modest Introduction to Swift - John S Jacobs Anderson
 * A Panel on a symbiosis between Civic Hacking and Perl Evangelism - Joshua Turcotte (& Michelle Koeth)
