@@ -83,4 +83,4 @@
 
 ## Wednesday
 
-* [A Perl Calendar](http://niceville.pm.org/talks/2017/perl-calendar.pdf) - [Example Calendar (http://niceville.pm.org/talks/2017/wall-calendar-2017-missy.pdf) - Tom Browder
+* [A Perl Calendar](http://niceville.pm.org/talks/2017/perl-calendar.pdf) - Tom Browder
