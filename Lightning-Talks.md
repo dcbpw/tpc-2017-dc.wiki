@@ -6,7 +6,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 
 * Things I Released Recently-ish - Dave Rolsky [youtube](https://www.youtube.com/watch?v=DVKfBV2xngg)
 * Tell Us Your Story - Ruth Holloway
-* LibCurl, The BEST web client for Perl 6 - Curt Tilmes
+* [LibCurl, The BEST web client for Perl 6](http://curt.tilmes.org/2017-TPC-LibCurl) - Curt Tilmes
 	
 * Why Dart should be your next programming language - Randal L. Schwartz
 * A new deprecation policy for perl - Abigail
