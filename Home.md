@@ -9,15 +9,17 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 * Perl 6 - docs, tutoring, and "real" work
 
-A Perl 6 hackathon will be held on Thursday at the conference hotel (Holiday Inn Alexandria at Carlyle), near or in the lobby or bar.
+A Perl 6 hackathon will be held on Thursday at the conference hotel (Holiday Inn Alexandria at Carlyle), near the lobby/bar/restaurant.
 
 Just the Docs part of last year's hackathon found several problems in the docs (found by beginners!), and at least two new people who have worked on Perl 6 through the year.
 
+People who did not attend the conference _are_ welcome.
+
+LOCATION CHANGE: We may also be in the Hackathon room (Mount Vernon II, Lobby floor, same hotel), next door to the tutorials. We have food, drinks, and power in Mount Vernon II, but the bar will have its own appeal.
+
 Bruce Gray (Util) will be in the lobby by 9:30, to help connect people who have projects needing hands/eyes/brains with people offering such, and to run the Docs part of the work.
 
-(Feel free to show up and start before 9:30).
-
-Many people intend to participate, but are in MJD's class, so we expect a jump in participation when that class ends at 5:30.
+Many people intend to participate, but are attending the paid tutorials, so we expect a jump in participation when those classes end at 5:30.
 
 ## BOFs
 
