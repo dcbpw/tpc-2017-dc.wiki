@@ -73,7 +73,7 @@
 * Writing Command Line Tools for Other People - Brad Lhotsky
 * Writing Useful Scientific Analysis Software - David Mertens
 * Writing XS in Plain C - bulk88
-* [Your Perl 5 brain, on Perl 6 - Bruce Gray](http://hack.p6c.org/~util/talks/YAPC/YAPC_NA_2017_-_Perl_6_-_Changes_to_my_Perl_5_Brain/) [youtube](https://www.youtube.com/watch?v=EUXclZ_d0DQ)
+* [Your Perl 5 brain, on Perl 6](http://hack.p6c.org/~util/talks/YAPC/YAPC_NA_2017_-_Perl_6_-_Changes_to_my_Perl_5_Brain/) - Bruce Gray [youtube](https://www.youtube.com/watch?v=EUXclZ_d0DQ)
 
 # Lightning Talks
 
