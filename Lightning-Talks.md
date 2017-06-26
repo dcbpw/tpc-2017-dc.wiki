@@ -10,7 +10,7 @@ Submit your talk through the [lighting talk signup google form](https://docs.goo
 	
 * Why Dart should be your next programming language - Randal L. Schwartz
 * A new deprecation policy for perl - Abigail
-* How I get to the â˜ž - David Golden [youtube](https://www.youtube.com/watch?v=vQ5qWey_SO4)
+* How I get to the ☞ - David Golden [youtube](https://www.youtube.com/watch?v=vQ5qWey_SO4)
 	
 * Re-installing without installing - Graham Ollis
 * Emulating Any API (and some other topics) - Lee Johnson [youtube](https://www.youtube.com/watch?v=cNlMIa-YOnM)
