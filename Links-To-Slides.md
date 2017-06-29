@@ -6,7 +6,7 @@
 * A Vim Environment For Perl Developers - Damian Conway
 * A little less line noise, please: Perl6 Regexen. - Steven Lembark
 * Advanced Parsing Techniques for Perl - Mark Jason Dominus
-* [Adventures in Failure: Error handling culture across languages](https://www.dropbox.com/sh/trs2ouyr8xlm2bg/AACbYAjpw9i_wgGnZ22WQiZoa?dl=1) - Andrew Grangaard
+* Adventures in Failure: Error handling culture across languages - [keynote](https://www.dropbox.com/sh/trs2ouyr8xlm2bg/AACbYAjpw9i_wgGnZ22WQiZoa?dl=1) [pdf]() - Andrew Grangaard
 * Amazon Alexa and Perl - Jason Terry
 * Basic Autonomous Driving Research - Philip Hood
 * BumpySkies: a passion-project postmortem - Jason McIntosh
